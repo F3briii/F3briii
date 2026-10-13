@@ -76,7 +76,7 @@
 
 ## 🚧 Featured Projects
 
-### 🧾 Cashier System
+### 🧾 CafePos
 A cashier application project focused on managing transactions and database operations.
 
 **Tech:** C#, PostgreSQL
@@ -86,17 +86,12 @@ A functional programming project for managing agricultural commodity stock, calc
 
 **Tech:** Scala 3, Functional Programming
 
-### 🛍️ SmartDagang
-A system concept for managing product and sales data, with an AI-based sales forecasting workflow when sufficient data is available.
-
-**Focus:** System Analysis, Data Management, AI Forecasting
-
 ### 🌐 Personal Portfolio
 A personal website showcasing my projects, skills, and development journey.
 
 **Tech:** HTML, CSS, JavaScript
 
-### 🐔 Poultry Feed Stock Management
+### 🐔 Sistem Managemen Telur
 An inventory management project for layer chicken feed, exploring the use of Min-Heap data structures and PostgreSQL.
 
 **Tech:** Data Structures, PostgreSQL

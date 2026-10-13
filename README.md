@@ -91,11 +91,6 @@ A personal website showcasing my projects, skills, and development journey.
 
 **Tech:** HTML, CSS, JavaScript
 
-### 🐔 Sistem Managemen Telur
-An inventory management project for layer chicken feed, exploring the use of Min-Heap data structures and PostgreSQL.
-
-**Tech:** Data Structures, PostgreSQL
-
 ---
 
 ## 🔥 GitHub Streak

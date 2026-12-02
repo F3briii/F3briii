@@ -84,7 +84,7 @@ I'm an Informatics student interested in software development, especially backen
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=F3briii&layout=compact&theme=tokyonight&hide_border=true&card_width=900)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=F3briii&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=F3briii&theme=tokyonight&hide_border=true&card_width=900)
 
 ## Connect With Me
 

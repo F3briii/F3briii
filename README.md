@@ -80,11 +80,11 @@ I'm an Informatics student interested in software development, especially backen
 
 ## GitHub Stats
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=F3briii&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=F3briii\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=F3briii&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=F3briii\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=F3briii&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=F3briii&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=F3briii\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=F3briii&layout=compact&theme=tokyonight&hide_border=true)
 
----
+![GitHub Streak](https://streak-stats.demolab.com?user=F3briii&theme=tokyonight&hide_border=true)
 
 ## Connect With Me
 
@@ -92,6 +92,4 @@ I'm an Informatics student interested in software development, especially backen
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning, always building.\</i>
-\</p>
+*Always learning, always building.*

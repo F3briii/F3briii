@@ -80,9 +80,9 @@ I'm an Informatics student interested in software development, especially backen
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=F3briii&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=F3briii&show_icons=true&theme=tokyonight&hide_border=true&card_width=900)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=F3briii&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=F3briii&layout=compact&theme=tokyonight&hide_border=true&card_width=900)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=F3briii&theme=tokyonight&hide_border=true)
 

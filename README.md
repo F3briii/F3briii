@@ -65,7 +65,7 @@ I'm an Informatics student interested in software development, especially backen
 | [Manajemen Stok Barang](https://github.com/F3briii/TugasUTSPweb) | Web-based inventory management application with stock statistics and item management. | PHP, MySQL, Bootstrap, JavaScript, jQuery |
 | [Koleksi Game](https://github.com/F3briii/UTS_PWEB_252410103039) | Pixel-themed game collection website with login, dashboard, profile, and collection management. | PHP, Laravel, Blade |
 | [Mafia Galon](https://github.com/F3briii/C_3039_MohamadFebriPratama_B_remedi) | Console application demonstrating Object-Oriented Programming concepts through a gallon distribution system. | C# |
-| [StokTani](https://github.com/F3briii/miniprojek-Fungpro) | Commodity inventory management program using functional programming concepts. | Scala 3 |
+| [StokTani](https://github.com/F3briii/StokTani) | Commodity inventory management program using functional programming concepts. | Scala 3 |
 
 ### Ongoing Projects
 

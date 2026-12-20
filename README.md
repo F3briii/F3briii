@@ -10,7 +10,7 @@ I'm an Informatics student interested in software development, especially backen
 
 - 🎓 Informatics Student at Universitas Jember (UNEJ)
 - 💻 Interested in Software Development and Backend Development
-- 🌱 Currently exploring C#, Scala 3, PHP, and Web Development
+- 🌱 Currently exploring C#, Scala 3, PHP, TypeScript, and Web Development
 - 🗄️ Interested in Database Management and Object-Oriented Programming
 - 🚀 Learning through academic projects and practical development
 
@@ -27,6 +27,7 @@ I'm an Informatics student interested in software development, especially backen
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Web Development**
 
@@ -49,6 +50,7 @@ I'm an Informatics student interested in software development, especially backen
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 ![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=flat-square&logo=laragon&logoColor=white)
 
 ## Projects
@@ -57,23 +59,24 @@ I'm an Informatics student interested in software development, especially backen
 
 ---
 
-| Project                                                                       | Description                                                                                                  | Technologies                              |
-| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------- |
-| [PortoWeb](https://github.com/F3briii/PortoWeb)                               | Personal portfolio website with responsive design and interactive elements.                                  | HTML, CSS, JavaScript                     |
-| [Manajemen Stok Barang](https://github.com/F3briii/TugasUTSPweb)              | Web-based inventory management application with stock statistics and item management.                        | PHP, MySQL, Bootstrap, JavaScript, jQuery |
-| [Koleksi Game](https://github.com/F3briii/UTS_PWEB_252410103039)              | Pixel-themed game collection website with login, dashboard, profile, and collection management.              | PHP, Laravel, Blade                       |
-| [Mafia Galon](https://github.com/F3briii/C_3039_MohamadFebriPratama_B_remedi) | Console application demonstrating Object-Oriented Programming concepts through a gallon distribution system. | C#                                        |
+| Project | Description | Technologies |
+|---|---|---|
+| [PortoWeb](https://github.com/F3briii/PortoWeb) | Personal portfolio website with responsive design and interactive elements. | HTML, CSS, JavaScript |
+| [Manajemen Stok Barang](https://github.com/F3briii/TugasUTSPweb) | Web-based inventory management application with stock statistics and item management. | PHP, MySQL, Bootstrap, JavaScript, jQuery |
+| [Koleksi Game](https://github.com/F3briii/UTS_PWEB_252410103039) | Pixel-themed game collection website with login, dashboard, profile, and collection management. | PHP, Laravel, Blade |
+| [Mafia Galon](https://github.com/F3briii/C_3039_MohamadFebriPratama_B_remedi) | Console application demonstrating Object-Oriented Programming concepts through a gallon distribution system. | C# |
+| [StokTani](https://github.com/F3briii/miniprojek-Fungpro) | Commodity inventory management program using functional programming concepts. | Scala 3 |
 
 ### Ongoing Projects
 
-| Project                                                   | Description                                                                   | Technologies |
-| --------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------ |
-| [StokTani](https://github.com/F3briii/miniprojek-Fungpro) | Commodity inventory management program using functional programming concepts. | Scala 3      |
+| Project | Description | Technologies |
+|---|---|---|
+| [CodeQuest](https://github.com/F3briii/code-quest) | Interactive programming knowledge quiz web application with multiple-choice and true/false questions. | TypeScript |
 
 ### Collaborative Projects
 
-| Project                                      | Description                                                                                               | Technologies                                           |
-| -------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| Project | Description | Technologies |
+|---|---|---|
 | [FindIT](https://github.com/ardian79/FindIT) | Lost and Found web application for Universitas Jember, supporting item reports, claims, and verification. | PHP, Laravel, Blade, Tailwind CSS, HTMX, MySQL, SQLite |
 
 ---
@@ -93,3 +96,4 @@ I'm an Informatics student interested in software development, especially backen
 ---
 
 *Always learning, always building.*
+
